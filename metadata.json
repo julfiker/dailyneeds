@@ -1,0 +1,7 @@
+{
+  "name": "Copy of DailyWise AI-Powered Mart",
+  "description": "A smart grocery and daily needs e-commerce app that uses AI to suggest products based on your specific needs and lifestyle queries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
